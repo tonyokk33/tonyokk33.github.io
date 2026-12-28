@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WELCOME - microSteam</title>
+    <link rel="stylesheet" href="./lib/bootstrap.min.css">
+    <link rel="stylesheet" href="./lib/style.css">
+</head>
+<body>
+    <header>
+        <div id="header" class="bg-1 fg-2">
+            <a class="navbar-brand" href="./index.html">
+                <img src="./assets/microSteam-gb.png" alt="microSteam Logo" width="60" height="50">
+            </a>
+
+            <nav class="navbar bg-1 fg-2" id="navbar">
+                <div class="container-fluid">
+                    <ul class="navbar-nav mb-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#catalog">Catalog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sales">Sales</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#comments">Reviews</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search for games" aria-label="Search"/>
+                        <button class="btn-outline theme-success" type="submit" id="btn-search">Search</button>
+                    </form>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+
+
+        <section id="sales">
+            <div id="sale-atmosphere" aria-hidden="true"></div>
+            <div class="sale-branding">
+                <img id="season-logo" class="sale-logo" src="./assets/logos/winter.png" alt="Winter Sale Logo" width="500" height="250">
+                <img class="sale-logo sale-microsteam" src="./assets/logos/microsteamlogo.png" alt="microSteam Logo" width="500" height="250">
+                <p id="sales-text"> Throughout the winter, we’re offering the best AAA games at discounts of up to 80%, sign up and explore our catalog.</p>
+            </div>
+            <div id="winter-sale" class="sales-carousel" role="region" aria-label="Games on sale">
+                <h2 class="sales-heading"><span>featured offers</span>Find your next adventure</h2>
+                <div class="sales-viewport">
+                    <div id="sales-track" class="sales-track"></div>
+                </div>
+                <div class="sales-controls">
+                    <button id="sales-previous" class="btn btn-primary" type="button" aria-label="Previous game">‹</button>
+                    <span id="sales-position" class="visually-hidden" aria-live="polite"></span>
+                    <button id="sales-next" class="btn btn-primary" type="button" aria-label="Next game">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog">
+            <h2>Game Catalog</h2>
+            <div id="catalog-container">
+                <!-- Game catalog will be dynamically loaded here -->
+            </div>
+        </section>
+
+        <section id="comments">
+            <h2>Comments About This Shop</h2>
+            <div id="comments-container">
+                <!-- Comments will be dynamically loaded here (READY!!) -->
+            </div>
+
+        </section>
+
+        <section id="FAQs">
+            <h2>Frequently Asked Questions</h2>
+            <div id="faq-container">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            #1 How do I request a refund for a game I purchased?
+                        </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            You can request a refund for any eligible purchase directly from your Account History or Support page. As long as the request is made within 14 days of purchase and the game has been played for less than 2 hours, your refund will be approved automatically back to your original payment method or store wallet.
+                        </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            #2 Can I transfer my downloaded games to another PC or drive?
+                        </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Yes. Go to your Library settings and select "Storage" to move installed games between drives on the same computer. If you're moving to a new PC, simply log in to your account and download your games again—all your progress is automatically synced via Cloud Saves for supported titles.
+                        </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            #3 Can I share my game library with family members?
+                        </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Yes. Through Family Sharing, you can authorize up to 5 family members to access and play games from your library on their own accounts—keeping their own save files and achievements separate. Please note that certain titles with third-party launchers or online subscriptions may be excluded from sharing.
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+
+        </section>
+
+    </main>
+    <footer class="bg-1 fg-2" id="footer">
+        <div class="footer-grid">
+        <div class="div-footer">
+          <h3 class="title">who we are?</h3>
+          <p class="info">We are more than just a video game store: we are a community built by gamers, for gamers. We curate the best titles, from unforgettable classics to the most anticipated releases, ensuring a fast, secure experience at the best price. Your next great adventure starts here.</p>
+        </div>
+
+        <div class="div-footer">
+          <h3 class="title">Categories</h3>
+          <a href="" class="links">sales</a>
+          <a href="" class="links">Game Catalog</a>
+          <a href="" class="links">Reviews</a>
+          <a href="" class="links">News</a>
+        </div>
+
+        <div class="div-footer">
+          <h3 class="title">need Help?</h3>
+          <a href="" class="links">FAQs</a>
+          <a href="" class="links">Guarantee Policy</a>
+          <a href="" class="links">Technical Support</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="info">&copy; 2026 microSteam ft tonyokk33. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+
+
+
+    <script src="./scripts/bootstrap.bundle.min.js"></script>
+    <script src="./scripts/index.js"></script>
+</body>
+</html>
