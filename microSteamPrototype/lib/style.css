@@ -760,8 +760,8 @@ body {
     #catalog .card-img-start {
         flex: 0 0 auto;
         width: 100%;
-        height: clamp(130px, 36vw, 170px);
-        max-height: 170px;
+        height: clamp(155px, 40vw, 200px);
+        max-height: 200px;
         min-height: 0;
         object-fit: contain;
         background: #03213e;
@@ -770,28 +770,28 @@ body {
     #catalog .card-image-wrap {
         flex: 0 0 auto;
         width: 100%;
-        height: clamp(130px, 36vw, 170px);
+        height: clamp(155px, 40vw, 200px);
         min-height: 0;
     }
 
     #catalog .card-image-wrap .card-img-start {
         height: 100%;
-        max-height: 170px;
+        max-height: 200px;
         object-fit: contain;
     }
 
     #catalog .card-row .card-body {
-        padding: 0.8rem;
+        padding: 1rem;
     }
 
     #catalog .card-row .card-title {
-        margin-bottom: 0.4rem;
-        font-size: 1.05rem;
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
     }
 
     #catalog .card-row .card-text {
-        margin-bottom: 0.4rem;
-        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
         line-height: 1.4;
     }
 
