@@ -676,6 +676,10 @@ body {
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .sales-slide {
+        flex-basis: 88%;
+    }
+
     .sale-branding {
         gap: 0.35rem;
         padding: 0.5rem;
@@ -760,24 +764,26 @@ body {
     #catalog .card-img-start {
         flex: 0 0 auto;
         width: 100%;
-        height: clamp(155px, 40vw, 200px);
-        max-height: 200px;
+        height: clamp(240px, 86vw, 560px);
+        max-height: 560px;
         min-height: 0;
-        object-fit: contain;
+        object-fit: cover;
+        object-position: center top;
         background: #03213e;
     }
 
     #catalog .card-image-wrap {
         flex: 0 0 auto;
         width: 100%;
-        height: clamp(155px, 40vw, 200px);
+        height: clamp(240px, 86vw, 560px);
         min-height: 0;
     }
 
     #catalog .card-image-wrap .card-img-start {
         height: 100%;
-        max-height: 200px;
-        object-fit: contain;
+        max-height: 560px;
+        object-fit: cover;
+        object-position: center top;
     }
 
     #catalog .card-row .card-body {

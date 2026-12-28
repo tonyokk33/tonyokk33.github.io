@@ -197,12 +197,14 @@ function loadSaleCarousel() {
 
     const showSaleItem = index => {
         activeIndex = (index + saleItems.length) % saleItems.length;
-        track.style.transform = `translateX(-${activeIndex * 100}%)`;
+        const slideWidth = track.children[0].getBoundingClientRect().width;
+        track.style.transform = `translateX(-${activeIndex * slideWidth}px)`;
         position.textContent = `${activeIndex + 1} / ${saleItems.length}`;
     };
 
     previousButton.addEventListener('click', () => showSaleItem(activeIndex - 1));
     nextButton.addEventListener('click', () => showSaleItem(activeIndex + 1));
+    window.addEventListener('resize', () => showSaleItem(activeIndex));
 
     carousel.addEventListener('mouseenter', () => window.clearInterval(autoplayTimer));
     carousel.addEventListener('mouseleave', startAutoplay);
