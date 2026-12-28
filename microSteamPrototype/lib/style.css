@@ -734,9 +734,11 @@ body {
     .sales-slide .card-img-start {
         flex: 0 0 auto;
         width: 100%;
-        height: clamp(130px, 40vw, 170px);
+        height: clamp(240px, 86vw, 560px);
+        max-height: 560px;
         min-height: 0;
-        object-fit: contain;
+        object-fit: cover;
+        object-position: center top;
         background: #021a2c;
     }
 
