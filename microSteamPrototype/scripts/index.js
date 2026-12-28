@@ -10,7 +10,7 @@ function loadComments(){
             text: "Hands down my favorite place to buy PC games. The download speeds are super fast, and the seasonal sales are unbeatable."
         },
         { 
-            user: "gemxd", 
+            user: "gemzzz", 
             text: "Clean interface, instant key delivery, and a massive library of both AAA titles and hidden indie gems. 10/10." 
         },
         { 

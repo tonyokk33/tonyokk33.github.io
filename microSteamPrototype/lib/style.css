@@ -214,8 +214,8 @@ img {
 
 .sale-logo {
     display: block;
-    width: min(100%, 500px);
-    max-height: clamp(140px, 19vw, 220px);
+    width: min(100%, 620px);
+    max-height: clamp(180px, 26vw, 300px);
     height: auto;
     object-fit: contain;
 }
@@ -638,7 +638,7 @@ body {
     }
 
     .sale-logo {
-        width: min(100%, 500px);
+        width: min(100%, 560px);
     }
 
     .sale-microsteam {
@@ -682,8 +682,8 @@ body {
     }
 
     .sale-logo {
-        width: min(100%, 380px);
-        max-height: 125px;
+        width: min(100%, 520px);
+        max-height: 190px;
     }
 
     .sale-microsteam {
@@ -760,8 +760,8 @@ body {
     #catalog .card-img-start {
         flex: 0 0 auto;
         width: 100%;
-        height: auto;
-        max-height: none;
+        height: clamp(130px, 36vw, 170px);
+        max-height: 170px;
         min-height: 0;
         object-fit: contain;
         background: #03213e;
@@ -770,14 +770,29 @@ body {
     #catalog .card-image-wrap {
         flex: 0 0 auto;
         width: 100%;
-        height: auto;
+        height: clamp(130px, 36vw, 170px);
         min-height: 0;
     }
 
     #catalog .card-image-wrap .card-img-start {
-        height: auto;
-        max-height: none;
+        height: 100%;
+        max-height: 170px;
         object-fit: contain;
+    }
+
+    #catalog .card-row .card-body {
+        padding: 0.8rem;
+    }
+
+    #catalog .card-row .card-title {
+        margin-bottom: 0.4rem;
+        font-size: 1.05rem;
+    }
+
+    #catalog .card-row .card-text {
+        margin-bottom: 0.4rem;
+        font-size: 0.9rem;
+        line-height: 1.4;
     }
 
     .comments-group {
